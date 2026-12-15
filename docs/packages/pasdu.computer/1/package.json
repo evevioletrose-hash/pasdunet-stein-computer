@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "id": "computer",
+      "members": {
+        "document": "computer.json"
+      },
+      "schema": "stein.computer/1",
+      "type": "stein.computer"
+    },
+    {
+      "id": "home",
+      "members": {
+        "document": "world.json"
+      },
+      "schema": "stein.atlas.world/1",
+      "type": "stein.atlas.world"
+    },
+    {
+      "id": "theme",
+      "members": {
+        "body": "palette.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    }
+  ],
+  "dependencies": {},
+  "format": "yggdrasil.package.lab",
+  "id": "pasdu.computer",
+  "imports": [],
+  "members": [
+    {
+      "bytes": 235,
+      "class": "document",
+      "path": "computer.json",
+      "sha256": "c54c1b40d7fbcc7fc87fa294a75c1330cb06bbc01f9a8173fe555b122d9b9d91"
+    },
+    {
+      "bytes": 39241,
+      "class": "document",
+      "path": "world.json",
+      "sha256": "d977cfc85ff580185e30e85b7d57c9f564a3372c0b9f66daa536c0d2dbf27dda"
+    },
+    {
+      "bytes": 968,
+      "class": "document",
+      "path": "palette.json",
+      "sha256": "0891de77c61a8d00d6bba8d602fa4d2322febc716d93991883f43c53d1b47256"
+    }
+  ],
+  "revision": 1,
+  "version": 2
+}

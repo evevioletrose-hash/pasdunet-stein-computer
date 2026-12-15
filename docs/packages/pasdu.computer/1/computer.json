@@ -1,0 +1,14 @@
+{
+  "format": "stein.computer",
+  "palette": "theme",
+  "roles": [
+    "pasdu/background",
+    "pasdu/panel",
+    "pasdu/accent",
+    "pasdu/text"
+  ],
+  "startup": "crawler",
+  "title": "PASDUNET",
+  "version": 1,
+  "world": "home"
+}
