@@ -1,0 +1,67 @@
+{
+  "format": "pasdunet.sprite.lab",
+  "version": 1,
+  "name": "brick-wall",
+  "size": [
+    16,
+    16
+  ],
+  "colours": {
+    "palette_name": "",
+    "swatches": [],
+    "literal_colours": [
+      [
+        0.47843137,
+        0.49411765,
+        0.4117647,
+        1
+      ]
+    ],
+    "linked_swatches": [],
+    "local_colour_keys": [],
+    "local_colours": {}
+  },
+  "legend": {
+    "A": [
+      9630,
+      9608,
+      -1,
+      1
+    ],
+    "B": [
+      9619,
+      9608,
+      -1,
+      1
+    ]
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "faces": {
+            "front": [
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "B B B B B B B B B B B B B B B B",
+              "B B B B B B B B B B B B B B B B",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "B B B B B B B B B B B B B B B B",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "A A A A A A A A A A A A A A A A",
+              "B B B B B B B B B B B B B B B B",
+              "B B B B B B B B B B B B B B B B"
+            ]
+          },
+          "protected": {}
+        }
+      ]
+    }
+  }
+}

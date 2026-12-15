@@ -1,0 +1,96 @@
+{
+  "format": "pasdunet.palette.lab",
+  "version": 1,
+  "id": "violent-rose",
+  "label": "Violent Rose",
+  "colours": [
+    {
+      "label": "background",
+      "swatch_id": "background",
+      "former_labels": [],
+      "rgba": [
+        0.09411764705882353,
+        0.06274509803921569,
+        0.09803921568627451,
+        1
+      ]
+    },
+    {
+      "label": "panel",
+      "swatch_id": "panel",
+      "former_labels": [],
+      "rgba": [
+        0.2235294117647059,
+        0.13725490196078433,
+        0.21568627450980393,
+        1
+      ]
+    },
+    {
+      "label": "accent",
+      "swatch_id": "accent",
+      "former_labels": [],
+      "rgba": [
+        0.8745098039215686,
+        0.30196078431372547,
+        0.5686274509803921,
+        1
+      ]
+    },
+    {
+      "label": "text",
+      "swatch_id": "text",
+      "former_labels": [],
+      "rgba": [
+        0.9568627450980393,
+        0.8588235294117647,
+        0.7843137254901961,
+        1
+      ]
+    },
+    {
+      "label": "hoodie",
+      "swatch_id": "hoodie",
+      "former_labels": [],
+      "rgba": [
+        0.8941176470588236,
+        0.7215686274509804,
+        0.28627450980392155,
+        1
+      ]
+    },
+    {
+      "label": "plaid",
+      "swatch_id": "plaid",
+      "former_labels": [],
+      "rgba": [
+        0.6235294117647059,
+        0.20392156862745098,
+        0.29411764705882354,
+        1
+      ]
+    },
+    {
+      "label": "lace",
+      "swatch_id": "lace",
+      "former_labels": [],
+      "rgba": [
+        0.1411764705882353,
+        0.12549019607843137,
+        0.1607843137254902,
+        1
+      ]
+    },
+    {
+      "label": "rose",
+      "swatch_id": "rose",
+      "former_labels": [],
+      "rgba": [
+        0.5450980392156862,
+        0.1411764705882353,
+        0.34509803921568627,
+        1
+      ]
+    }
+  ]
+}

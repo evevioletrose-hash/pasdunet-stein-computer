@@ -1,0 +1,96 @@
+{
+  "format": "pasdunet.palette.lab",
+  "version": 1,
+  "id": "scribblebeast",
+  "label": "Scribblebeast",
+  "colours": [
+    {
+      "label": "background",
+      "swatch_id": "background",
+      "former_labels": [],
+      "rgba": [
+        0.07450980392156863,
+        0.06274509803921569,
+        0.0784313725490196,
+        1
+      ]
+    },
+    {
+      "label": "panel",
+      "swatch_id": "panel",
+      "former_labels": [],
+      "rgba": [
+        0.18823529411764706,
+        0.13725490196078433,
+        0.14901960784313725,
+        1
+      ]
+    },
+    {
+      "label": "accent",
+      "swatch_id": "accent",
+      "former_labels": [],
+      "rgba": [
+        0.8509803921568627,
+        0.615686274509804,
+        0.5411764705882353,
+        1
+      ]
+    },
+    {
+      "label": "text",
+      "swatch_id": "text",
+      "former_labels": [],
+      "rgba": [
+        0.9607843137254902,
+        0.8705882352941177,
+        0.7843137254901961,
+        1
+      ]
+    },
+    {
+      "label": "void",
+      "swatch_id": "void",
+      "former_labels": [],
+      "rgba": [
+        0.03137254901960784,
+        0.027450980392156862,
+        0.03529411764705882,
+        1
+      ]
+    },
+    {
+      "label": "ink",
+      "swatch_id": "ink",
+      "former_labels": [],
+      "rgba": [
+        0.11764705882352941,
+        0.09803921568627451,
+        0.12941176470588237,
+        1
+      ]
+    },
+    {
+      "label": "paper",
+      "swatch_id": "paper",
+      "former_labels": [],
+      "rgba": [
+        0.8509803921568627,
+        0.7137254901960784,
+        0.6313725490196078,
+        1
+      ]
+    },
+    {
+      "label": "hair",
+      "swatch_id": "hair",
+      "former_labels": [],
+      "rgba": [
+        0.6941176470588235,
+        0.6274509803921569,
+        0.6627450980392157,
+        1
+      ]
+    }
+  ]
+}

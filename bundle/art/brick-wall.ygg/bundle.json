@@ -1,0 +1,11 @@
+{
+  "format": "yggdrasil.bundle.lab",
+  "roots": [
+    {
+      "package": "pasdunet.brick",
+      "revision": 1,
+      "sha256": "ae60d287cb8b3a618080f56348b4bca154df94c39367638014d92a3c9c4ebd4d"
+    }
+  ],
+  "version": 1
+}

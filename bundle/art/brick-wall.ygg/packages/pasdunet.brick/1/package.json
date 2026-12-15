@@ -1,0 +1,89 @@
+{
+  "assets": [
+    {
+      "id": "ambient",
+      "members": {
+        "body": "art.palette/ambient.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "g-2588",
+      "members": {
+        "body": "art.glyph/g-2588.json"
+      },
+      "schema": "art.glyph/1",
+      "type": "art.glyph"
+    },
+    {
+      "id": "g-2593",
+      "members": {
+        "body": "art.glyph/g-2593.json"
+      },
+      "schema": "art.glyph/1",
+      "type": "art.glyph"
+    },
+    {
+      "id": "g-259e",
+      "members": {
+        "body": "art.glyph/g-259e.json"
+      },
+      "schema": "art.glyph/1",
+      "type": "art.glyph"
+    },
+    {
+      "id": "brick-wall",
+      "members": {
+        "bindings": "art.sprite/brick-wall.bindings.json",
+        "body": "art.sprite/brick-wall.json"
+      },
+      "schema": "art.sprite/1",
+      "type": "art.sprite"
+    }
+  ],
+  "dependencies": {},
+  "format": "yggdrasil.package.lab",
+  "id": "pasdunet.brick",
+  "imports": [],
+  "members": [
+    {
+      "bytes": 1020,
+      "class": "document",
+      "path": "art.palette/ambient.json",
+      "sha256": "7a6675f0db1b9786c9b6bf38a853c931018e5ea25859afea15e7fb0af0736087"
+    },
+    {
+      "bytes": 352,
+      "class": "document",
+      "path": "art.glyph/g-2588.json",
+      "sha256": "cff16fadd1d8512d3d47d0f342fe6fb50e1cac7d4b8491e719933f606cfe9500"
+    },
+    {
+      "bytes": 351,
+      "class": "document",
+      "path": "art.glyph/g-2593.json",
+      "sha256": "30bf12fc8d4159fa84e22653eff4eeb000e154fb8ff1ad09fea0141f11af4de6"
+    },
+    {
+      "bytes": 354,
+      "class": "document",
+      "path": "art.glyph/g-259e.json",
+      "sha256": "389872eee2cd01a78b5dcdaeeabd35d6e8086f7a5b6fd852e045a8b5e1495b18"
+    },
+    {
+      "bytes": 1545,
+      "class": "document",
+      "path": "art.sprite/brick-wall.json",
+      "sha256": "1e43b7b7417d4c9d014f46236ef94d58e9278866805bc829d461af496b57a55b"
+    },
+    {
+      "bytes": 206,
+      "class": "document",
+      "path": "art.sprite/brick-wall.bindings.json",
+      "sha256": "75145b7b0d385e26c206047a09edd57dbe977f35e140e376bc5fd6f6a09c8d2c"
+    }
+  ],
+  "revision": 1,
+  "version": 2
+}

@@ -1,0 +1,96 @@
+{
+  "format": "pasdunet.palette.lab",
+  "version": 1,
+  "id": "face",
+  "label": "FACE - Rust and Phosphor",
+  "colours": [
+    {
+      "label": "background",
+      "swatch_id": "background",
+      "former_labels": [],
+      "rgba": [
+        0.09803921568627451,
+        0.0784313725490196,
+        0.08627450980392157,
+        1
+      ]
+    },
+    {
+      "label": "panel",
+      "swatch_id": "panel",
+      "former_labels": [],
+      "rgba": [
+        0.2235294117647059,
+        0.1568627450980392,
+        0.16470588235294117,
+        1
+      ]
+    },
+    {
+      "label": "accent",
+      "swatch_id": "accent",
+      "former_labels": [],
+      "rgba": [
+        0.796078431372549,
+        0.3568627450980392,
+        0.28627450980392155,
+        1
+      ]
+    },
+    {
+      "label": "text",
+      "swatch_id": "text",
+      "former_labels": [],
+      "rgba": [
+        0.9137254901960784,
+        0.8431372549019608,
+        0.7450980392156863,
+        1
+      ]
+    },
+    {
+      "label": "rust",
+      "swatch_id": "rust",
+      "former_labels": [],
+      "rgba": [
+        0.47058823529411764,
+        0.23137254901960785,
+        0.20392156862745098,
+        1
+      ]
+    },
+    {
+      "label": "steel",
+      "swatch_id": "steel",
+      "former_labels": [],
+      "rgba": [
+        0.4117647058823529,
+        0.4392156862745098,
+        0.47058823529411764,
+        1
+      ]
+    },
+    {
+      "label": "phosphor",
+      "swatch_id": "phosphor",
+      "former_labels": [],
+      "rgba": [
+        0.42745098039215684,
+        0.8392156862745098,
+        0.8,
+        1
+      ]
+    },
+    {
+      "label": "warning",
+      "swatch_id": "warning",
+      "former_labels": [],
+      "rgba": [
+        0.9568627450980393,
+        0.7372549019607844,
+        0.39215686274509803,
+        1
+      ]
+    }
+  ]
+}

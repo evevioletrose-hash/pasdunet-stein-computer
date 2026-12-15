@@ -1,0 +1,124 @@
+{
+  "assets": [
+    {
+      "id": "face",
+      "members": {
+        "body": "art.palette/face.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "hol",
+      "members": {
+        "body": "art.palette/hol.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "limerence",
+      "members": {
+        "body": "art.palette/limerence.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "pasdu",
+      "members": {
+        "body": "art.palette/pasdu.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "ruined-garden",
+      "members": {
+        "body": "art.palette/ruined-garden.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "scribblebeast",
+      "members": {
+        "body": "art.palette/scribblebeast.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "violent-rose",
+      "members": {
+        "body": "art.palette/violent-rose.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    },
+    {
+      "id": "xiii",
+      "members": {
+        "body": "art.palette/xiii.json"
+      },
+      "schema": "art.palette/1",
+      "type": "art.palette"
+    }
+  ],
+  "dependencies": {},
+  "format": "yggdrasil.package.lab",
+  "id": "pasdunet.palettes",
+  "imports": [],
+  "members": [
+    {
+      "bytes": 1821,
+      "class": "document",
+      "path": "art.palette/face.json",
+      "sha256": "5f8dd5441027e3084d1412f6d6cd0c45a508a61b7256ba44bb3a923d69ba9ca5"
+    },
+    {
+      "bytes": 962,
+      "class": "document",
+      "path": "art.palette/hol.json",
+      "sha256": "e60dce997a3e6d19ddb68772e7b9e8455c6aed5bebeac4040bc1d7ba697f1227"
+    },
+    {
+      "bytes": 1816,
+      "class": "document",
+      "path": "art.palette/limerence.json",
+      "sha256": "9f40978c389971616384da4ed2a87773a356af8abfb4ec481266713192e4d441"
+    },
+    {
+      "bytes": 968,
+      "class": "document",
+      "path": "art.palette/pasdu.json",
+      "sha256": "0891de77c61a8d00d6bba8d602fa4d2322febc716d93991883f43c53d1b47256"
+    },
+    {
+      "bytes": 1821,
+      "class": "document",
+      "path": "art.palette/ruined-garden.json",
+      "sha256": "562391348c710ffb62c246de20400f6aafbb66874895f33e5e46250a8d8de144"
+    },
+    {
+      "bytes": 1820,
+      "class": "document",
+      "path": "art.palette/scribblebeast.json",
+      "sha256": "bffa0b5ec5e51019e0eb410c4ece3fb19d3cf928151178fb260c57637e3b077f"
+    },
+    {
+      "bytes": 1824,
+      "class": "document",
+      "path": "art.palette/violent-rose.json",
+      "sha256": "2d826e17903bb65f0584faf195dbe67c5bea09fb535dcb41f8019506bcd87dcf"
+    },
+    {
+      "bytes": 1820,
+      "class": "document",
+      "path": "art.palette/xiii.json",
+      "sha256": "34152ed1654892b8a96415f745a704fe43e6e501f3c17fb425bfd760ea3643df"
+    }
+  ],
+  "revision": 1,
+  "version": 2
+}

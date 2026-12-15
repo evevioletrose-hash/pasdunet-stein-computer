@@ -1,0 +1,26 @@
+{
+  "assets": [
+    {
+      "id": "world",
+      "members": {
+        "document": "world.json"
+      },
+      "schema": "stein.atlas.world/1",
+      "type": "stein.atlas.world"
+    }
+  ],
+  "dependencies": {},
+  "format": "yggdrasil.package.lab",
+  "id": "pasdu.world",
+  "imports": [],
+  "members": [
+    {
+      "bytes": 3261,
+      "class": "document",
+      "path": "world.json",
+      "sha256": "b38ee836b39cbd0ba1bbedacc13f538ee5b27472fdbd068ff0b678e2a00a7eaa"
+    }
+  ],
+  "revision": 2,
+  "version": 2
+}

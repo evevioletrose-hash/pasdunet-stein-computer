@@ -1,0 +1,11 @@
+{
+  "format": "yggdrasil.bundle.lab",
+  "roots": [
+    {
+      "package": "pasdunet.palettes",
+      "revision": 1,
+      "sha256": "b6b1a5a8625b4b630c0b70c893d04a7612e03e3fda93c7df1c0a0cd044bd5320"
+    }
+  ],
+  "version": 1
+}

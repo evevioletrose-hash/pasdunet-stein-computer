@@ -1,0 +1,22 @@
+{
+  "category": "Pasdunet",
+  "copy_character": "",
+  "format": "pasdunet.glyph.lab",
+  "name": "",
+  "p_code": "fsh",
+  "paste_character": "",
+  "pixels": [
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+  ],
+  "sort_order": 0,
+  "unicode": 9608,
+  "version": 1
+}
