@@ -1,0 +1,1557 @@
+{
+  "version": 1,
+  "turn": 0,
+  "profile": "thirteen",
+  "player": {
+    "name": "Number Thirteen",
+    "health": 10,
+    "room": 0
+  },
+  "rooms": [
+    {
+      "name": "Line Up",
+      "description": "Ten-inch windows. A line, marked by a sign. A bell ringing out over a crowd getting loud. It's time for next in line. Seven, eight - but don't be late.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 1
+        },
+        {
+          "direction": "east",
+          "destination": 3
+        },
+        {
+          "direction": "south",
+          "destination": 2
+        },
+        {
+          "direction": "up",
+          "destination": 19
+        }
+      ]
+    },
+    {
+      "name": "Same Place",
+      "description": "A worldwide patch of ice. Our feet stay locked in space. Every day feels like I've taken a step backwards. Nine, ten, I did it over again.",
+      "exits": [
+        {
+          "direction": "south",
+          "destination": 0
+        },
+        {
+          "direction": "east",
+          "destination": 4
+        }
+      ]
+    },
+    {
+      "name": "A Parking Lot",
+      "description": "Full moon, side streets. The sky beams. Stars, suns and stuff. Dig my feet in the gravel. Cars no longer scream.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 0
+        },
+        {
+          "direction": "east",
+          "destination": 5
+        },
+        {
+          "direction": "south",
+          "destination": 7
+        }
+      ]
+    },
+    {
+      "name": "In Hand",
+      "description": "The suited numbers one through ten, the jack and king's all in, and patiently the queen of violets sits in hand. We hang on threads so thin to eyes they draw no line.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 0
+        },
+        {
+          "direction": "north",
+          "destination": 4
+        },
+        {
+          "direction": "south",
+          "destination": 5
+        },
+        {
+          "direction": "east",
+          "destination": 6
+        }
+      ]
+    },
+    {
+      "name": "In the Mirror",
+      "description": "I watch myself behind the glass. Me as a child walking in the grass. Same face, same place, same lie as last time. Have you seen you?",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 1
+        },
+        {
+          "direction": "south",
+          "destination": 3
+        }
+      ]
+    },
+    {
+      "name": "The Grass",
+      "description": "Sunday mornings. The calm, the breeze. Fields of unending violets. The grass isn't greener. It's not any different there. Your eyes are just tinted green.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 2
+        },
+        {
+          "direction": "north",
+          "destination": 3
+        },
+        {
+          "direction": "south",
+          "destination": 9
+        }
+      ]
+    },
+    {
+      "name": "The Safety of Her Studio",
+      "description": "You have every tool in duplicates and back up strings. We've all got stories, we've all got scars, we've all got pasts, unfinished art. If only I could stay where I am today.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 3
+        },
+        {
+          "direction": "up",
+          "destination": 24
+        }
+      ]
+    },
+    {
+      "name": "The High Road",
+      "description": "I could see a hundred miles. I can't get around this roadblock now. Diamond lights, neon sunrise.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 2
+        },
+        {
+          "direction": "east",
+          "destination": 8
+        }
+      ]
+    },
+    {
+      "name": "The Town Square",
+      "description": "All around, people shout. The people watching on and on. See my name in lights.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 7
+        },
+        {
+          "direction": "east",
+          "destination": 9
+        },
+        {
+          "direction": "south",
+          "destination": 10
+        }
+      ]
+    },
+    {
+      "name": "The Hospital",
+      "description": "Bright lights like needles in my eyes. A kiss on the cheek, a newborn baby. Watching you grow too fast for me.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 5
+        },
+        {
+          "direction": "west",
+          "destination": 8
+        }
+      ]
+    },
+    {
+      "name": "Tower of Babble",
+      "description": "The PASDU Company. This shaky tower ready to topple down. Ringing sounds, all around.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 8
+        },
+        {
+          "direction": "west",
+          "destination": 11
+        },
+        {
+          "direction": "east",
+          "destination": 13
+        },
+        {
+          "direction": "south",
+          "destination": 12
+        },
+        {
+          "direction": "up",
+          "destination": 20
+        }
+      ]
+    },
+    {
+      "name": "A Fifteen Minute Break",
+      "description": "Burnt bread. Sitting, bouncing my knee. A job is a job. It's mine and I'll waste it.",
+      "exits": [
+        {
+          "direction": "east",
+          "destination": 10
+        }
+      ]
+    },
+    {
+      "name": "Changing Gears",
+      "description": "A million cogs were set to turn. Spin my wheel, pull my strings. Wages stagnate while expenses rising.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 10
+        },
+        {
+          "direction": "down",
+          "destination": 14
+        }
+      ]
+    },
+    {
+      "name": "Shady Banks",
+      "description": "Shady banks where it'll never see the light of day. The beautiful chandelier. My lights turn down.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 10
+        },
+        {
+          "direction": "down",
+          "destination": 15
+        }
+      ]
+    },
+    {
+      "name": "Broken Stone",
+      "description": "Forever building on broken stone. The pieces fell beneath the cracks. Let's talk about the people beneath your feet.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 12
+        },
+        {
+          "direction": "east",
+          "destination": 15
+        },
+        {
+          "direction": "down",
+          "destination": 16
+        }
+      ]
+    },
+    {
+      "name": "The Pit",
+      "description": "The sinkhole. The walls are lined with scratching things. Everything is red and blinding bright.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 13
+        },
+        {
+          "direction": "west",
+          "destination": 14
+        },
+        {
+          "direction": "down",
+          "destination": 17
+        }
+      ]
+    },
+    {
+      "name": "Dredge",
+      "description": "Fog waits for me. Head face down into the muck. Lifting the floors looking for the lost parts of me. I'm digging my way out, further down some how.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 14
+        },
+        {
+          "direction": "down",
+          "destination": 18
+        }
+      ]
+    },
+    {
+      "name": "The Well",
+      "description": "We're ever sliding down the well. I feel the rain, pouring down on me. Water's to ankles. I think I've found the depths of this place.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 15
+        },
+        {
+          "direction": "down",
+          "destination": 19
+        }
+      ]
+    },
+    {
+      "name": "The Tip of a Needlepoint",
+      "description": "Angels dancin' on this pin-head. Can we fit on the tip? A circular rhythm. Join in on a chorus.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 16
+        },
+        {
+          "direction": "east",
+          "destination": 19
+        }
+      ]
+    },
+    {
+      "name": "A House of Cards",
+      "description": "I built myself up on broken brick. The call is coming from inside the house. Time and time again I find myself right back where I began.",
+      "exits": [
+        {
+          "direction": "up",
+          "destination": 17
+        },
+        {
+          "direction": "west",
+          "destination": 18
+        },
+        {
+          "direction": "down",
+          "destination": 0
+        }
+      ]
+    },
+    {
+      "name": "Development Preview",
+      "description": "The PASDU Company. An extraordinary machine for ordinary people. In this horrible shade of blue. STEIN. Making everything possible.",
+      "exits": [
+        {
+          "direction": "down",
+          "destination": 10
+        },
+        {
+          "direction": "east",
+          "destination": 21
+        },
+        {
+          "direction": "south",
+          "destination": 27
+        }
+      ]
+    },
+    {
+      "name": "Alphabet Machine",
+      "description": "A through Z across row 5, starting at the left. Chromatic points of light like hail. I watch myself behind the glass.",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 20
+        },
+        {
+          "direction": "east",
+          "destination": 22
+        }
+      ]
+    },
+    {
+      "name": "Technical Publications",
+      "description": "Out into the hall. Corrections, diagrams, rejected statements and procedural changes. Words, too much or not enough?",
+      "exits": [
+        {
+          "direction": "west",
+          "destination": 21
+        },
+        {
+          "direction": "south",
+          "destination": 23
+        }
+      ]
+    },
+    {
+      "name": "Electronic Typewriter",
+      "description": "A blank display waiting for input. The light hits my eyes like a punch. Show me myself.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 22
+        },
+        {
+          "direction": "south",
+          "destination": 24
+        }
+      ]
+    },
+    {
+      "name": "Behaviour & Safety",
+      "description": "Three Letters. They appear side by side, starting at column 0 on row 1. Everything from him to me.",
+      "exits": [
+        {
+          "direction": "north",
+          "destination": 23
+        },
+        {
+          "direction": "west",
+          "destination": 25
+        },
+        {
+          "direction": "down",
+          "destination": 6
+        }
+      ]
+    },
+    {
+      "name": "A Magnificent Castle",
+      "description": "A city full of people. Me as a child walking in the grass. One time, one light, one smile.",
+      "exits": [
+        {
+          "direction": "east",
+          "destination": 24
+        },
+        {
+          "direction": "west",
+          "destination": 26
+        }
+      ]
+    },
+    {
+      "name": "STEIN Computer Library",
+      "description": "Two experimental configurations are preserved in the STEIN Computer Library. In one spot they fit too lose, but here there's no fucking room.",
+      "exits": [
+        {
+          "direction": "east",
+          "destination": 25
+        },
+        {
+          "direction": "north",
+          "destination": 27
+        }
+      ]
+    },
+    {
+      "name": "First Letter",
+      "description": "The letter A near the upper-left corner of the screen. I could see myself drawing lines. I'm haunted by a melody, written in C.",
+      "exits": [
+        {
+          "direction": "south",
+          "destination": 26
+        },
+        {
+          "direction": "north",
+          "destination": 20
+        }
+      ]
+    }
+  ],
+  "things": [
+    {
+      "room": 0,
+      "carried": false,
+      "keyword": "clock",
+      "name": "A broken clock",
+      "description": "A broken clock, a record skip, same lines as years go by.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "Same place, same time, just once."
+        },
+        {
+          "topic": "next",
+          "text": "Number thirteen - I don't - I - NUMBER FOURTEEN."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "count",
+          "reply": "next"
+        }
+      ]
+    },
+    {
+      "room": 0,
+      "carried": false,
+      "keyword": "card",
+      "name": "A card",
+      "description": "Ah, thirteen - a real number for me.",
+      "presence": "Who has number thirteen?",
+      "knowledge": [
+        {
+          "topic": "face",
+          "text": "Same face, same place, same lie as last time."
+        },
+        {
+          "topic": "back",
+          "text": "Look at me - a card, a tragedy, your queen."
+        }
+      ]
+    },
+    {
+      "room": 1,
+      "carried": false,
+      "keyword": "shoes",
+      "name": "A pair of shoes",
+      "description": "They go unworn and unused.",
+      "presence": "I've lost my place in line.",
+      "knowledge": [
+        {
+          "topic": "steps",
+          "text": "One, two, I couldn't tie my shoes. My small steps have led me to lakes too vast for me."
+        }
+      ]
+    },
+    {
+      "room": 2,
+      "carried": false,
+      "keyword": "god",
+      "name": "A god",
+      "description": "Gravity in my headlock.",
+      "presence": "Where are my car keys?",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "keys",
+          "text": "I must have put them down somewhere I can't see now."
+        },
+        {
+          "topic": "laugh",
+          "text": "I'd fistfight a god in a parking lot if I made you laugh."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "smile",
+          "reply": "laugh"
+        }
+      ]
+    },
+    {
+      "room": 3,
+      "carried": false,
+      "keyword": "queen",
+      "name": "Queen of Violets",
+      "description": "Queen of Violets, queen of silence.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "number",
+          "text": "Ah, thirteen - a real number for me."
+        },
+        {
+          "topic": "time",
+          "text": "I wish I could have some time enjoying my time."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "count",
+          "reply": "number"
+        }
+      ]
+    },
+    {
+      "room": 3,
+      "carried": false,
+      "keyword": "door",
+      "name": "Open door",
+      "description": "Woven words, carved to stone. Where for you a door, for me dead end.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "open",
+          "text": "Open door don't open no more for me."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "open",
+          "reply": "open"
+        }
+      ]
+    },
+    {
+      "room": 4,
+      "carried": false,
+      "keyword": "mask",
+      "name": "The mask",
+      "description": "Layers of lace. Where does the mask begin? Where does the Pasdu end?",
+      "presence": "A form that I vaguely recognize as myself.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "smile",
+          "text": "She smiles with me."
+        },
+        {
+          "topic": "inside",
+          "text": "Hi, me, tell me where to find me. Every angle seems to lead back to me."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "smile",
+          "reply": "smile"
+        }
+      ]
+    },
+    {
+      "room": 5,
+      "carried": false,
+      "keyword": "keys",
+      "name": "My car keys",
+      "description": "Without them my life can't move on.",
+      "presence": "I must have dropped them.",
+      "knowledge": [
+        {
+          "topic": "door",
+          "text": "Open door can't be forced."
+        }
+      ]
+    },
+    {
+      "room": 0,
+      "carried": false,
+      "keyword": "sign",
+      "name": "A sign",
+      "description": "Every letter writ in a different language that's been dead for centuries.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "Wait time - eternity."
+        }
+      ]
+    },
+    {
+      "room": 5,
+      "carried": false,
+      "keyword": "flower",
+      "name": "The flower",
+      "description": "The flower, blue like a bruise.",
+      "presence": "I bloom where I'm planted.",
+      "knowledge": [
+        {
+          "topic": "name",
+          "text": "I can only answer in violets."
+        }
+      ]
+    },
+    {
+      "room": 6,
+      "carried": false,
+      "keyword": "couch",
+      "name": "My couch",
+      "description": "That deep shade of purple. To be able to just sit in comfort.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "rest",
+          "text": "Take a moment to breathe and just let yourself be. Cosmic terror can wait."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "sit",
+          "reply": "rest"
+        }
+      ]
+    },
+    {
+      "room": 6,
+      "carried": false,
+      "keyword": "floor",
+      "name": "The floor",
+      "description": "Put your ear to the floor.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "steps",
+          "text": "You can hear, like prehistoric footsteps, my projects hit with no stereo plugged in."
+        },
+        {
+          "topic": "time",
+          "text": "Always four to the bar because music theory is hard."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "listen",
+          "reply": "steps"
+        }
+      ]
+    },
+    {
+      "room": 6,
+      "carried": false,
+      "keyword": "guitar",
+      "name": "My guitar",
+      "description": "I kicked off mah boots and cased up my guitar.",
+      "presence": "Listen well to my hands.",
+      "knowledge": [
+        {
+          "topic": "strings",
+          "text": "You played me, I'll play you back."
+        },
+        {
+          "topic": "road",
+          "text": "Strapped on my boots, I picked up my guitar, headed down the road, under the moon and stars."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "strum",
+          "reply": "strings"
+        }
+      ]
+    },
+    {
+      "room": 6,
+      "carried": false,
+      "keyword": "record",
+      "name": "The record",
+      "description": "Incomplete lyrics and bass lines that need a repeat on the recording to get the river of rhythm flowing.",
+      "presence": "A melody, written in C.",
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "It plays, it plays inside my head. I've got no time to try again."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "listen",
+          "reply": "time"
+        }
+      ]
+    },
+    {
+      "room": 7,
+      "carried": false,
+      "keyword": "man",
+      "name": "A man in plaid",
+      "description": "That black and red jacket. He fixes my car without me askin'.",
+      "presence": "I'm always burning oil.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "day",
+          "text": "Hi, how are you today? How was your day? You feeling okay?"
+        },
+        {
+          "topic": "home",
+          "text": "I would like to go back to my cat memes."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "day"
+        }
+      ]
+    },
+    {
+      "room": 8,
+      "carried": false,
+      "keyword": "stage",
+      "name": "A stage",
+      "description": "Spotlights lit. The star shines on Violet and on and on.",
+      "presence": "Step right up.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "music",
+          "text": "To no end I'm looping bars, wasting hours."
+        },
+        {
+          "topic": "work",
+          "text": "Forever hating the product, but loving the process."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "listen",
+          "reply": "music"
+        }
+      ]
+    },
+    {
+      "room": 8,
+      "carried": false,
+      "keyword": "swing",
+      "name": "The swing",
+      "description": "Watching you go, back and forth on the swing.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "I'm losing years already, and I'm in so few."
+        },
+        {
+          "topic": "rest",
+          "text": "Happily, peacefully falling asleep."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "sit",
+          "reply": "rest"
+        }
+      ]
+    },
+    {
+      "room": 9,
+      "carried": false,
+      "keyword": "friend",
+      "name": "My friend",
+      "description": "A pleasant smile, a warm hug, a nod that says you did all you could.",
+      "presence": "Feeling hungry, missing someone.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "home",
+          "text": "If everybody slept in beds as comfy as me, maybe I'd be able to sleep."
+        },
+        {
+          "topic": "smile",
+          "text": "I'll never run out of hugs."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "smile",
+          "reply": "smile"
+        }
+      ]
+    },
+    {
+      "room": 9,
+      "carried": false,
+      "keyword": "note",
+      "name": "A note",
+      "description": "I wrote it in a note, I wrote it in my prose.",
+      "presence": "I wrote you to say hello.",
+      "knowledge": [
+        {
+          "topic": "inside",
+          "text": "Where do you put memories that are too big?"
+        },
+        {
+          "topic": "back",
+          "text": "I talked to a stranger today, and it felt just like a hug."
+        }
+      ]
+    },
+    {
+      "room": 10,
+      "carried": false,
+      "keyword": "stranger",
+      "name": "A stranger",
+      "description": "The last service with a smile. Shinin' bright like gaslights.",
+      "presence": "Let's talk. I sell mobile phones and care about your worries and woes.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "work",
+          "text": "If I go home, I won't earn my pay."
+        },
+        {
+          "topic": "friends",
+          "text": "I don't need to know their name. I don't need to know their past. I don't need to know a thing. You don't need to say a thing."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "friends"
+        }
+      ]
+    },
+    {
+      "room": 10,
+      "carried": false,
+      "keyword": "phones",
+      "name": "Mobile phones",
+      "description": "Freezing blue screen. It costs as much as two pairs of shoes.",
+      "presence": "I hear the ringing in my head, every single day.",
+      "knowledge": [
+        {
+          "topic": "call",
+          "text": "I'm listening, but all I hear is dumb dead air."
+        },
+        {
+          "topic": "answer",
+          "text": "There's something in what you said. There's something else I hear."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "listen",
+          "reply": "call"
+        },
+        {
+          "name": "answer",
+          "reply": "answer"
+        }
+      ]
+    },
+    {
+      "room": 11,
+      "carried": false,
+      "keyword": "meal",
+      "name": "The last kid's meal",
+      "description": "The last kid's meal that's got a toy inside.",
+      "presence": "You look hungry. You look like you could eat.",
+      "knowledge": [
+        {
+          "topic": "toy",
+          "text": "I feel like a hardcore dungeon crawler."
+        },
+        {
+          "topic": "inside",
+          "text": "Less like a treat and more like a meal."
+        }
+      ]
+    },
+    {
+      "room": 11,
+      "carried": false,
+      "keyword": "cup",
+      "name": "My purple cup",
+      "description": "That deep shade of purple, the colour of struggle, the colour of saviour, the colour complementing yellow.",
+      "presence": "My purple cup fillin up.",
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "I've got no spoons to spend."
+        }
+      ]
+    },
+    {
+      "room": 12,
+      "carried": false,
+      "keyword": "machine",
+      "name": "A machine",
+      "description": "Clean start, reformat, all zero's. Missing a screw or three.",
+      "presence": "I'm wired, I'm tired, I'm making stuff.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "queen",
+          "text": "Not a king, and certainly not your queen."
+        },
+        {
+          "topic": "work",
+          "text": "I want things delineated properly!"
+        },
+        {
+          "topic": "song",
+          "text": "If you pull I'll pull back."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "work"
+        },
+        {
+          "name": "pull",
+          "reply": "song"
+        }
+      ]
+    },
+    {
+      "room": 12,
+      "carried": false,
+      "keyword": "switch",
+      "name": "The switch",
+      "description": "Where's the switch in me that says this day is done?",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "day",
+          "text": "Do it again the next day."
+        },
+        {
+          "topic": "time",
+          "text": "Every time you stop a day goes by."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "push",
+          "reply": "day"
+        }
+      ]
+    },
+    {
+      "room": 13,
+      "carried": false,
+      "keyword": "accountant",
+      "name": "An accountant",
+      "description": "This ghost keeps giving me his two cents.",
+      "presence": "His pocket is out of balance and he can't pay his taxes.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "home",
+          "text": "I paid my mortgage for this month but I'm cursed and I paid for a house that's haunted."
+        },
+        {
+          "topic": "friends",
+          "text": "The ghosts that haunt me are my friends, and I miss them."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "friends"
+        }
+      ]
+    },
+    {
+      "room": 13,
+      "carried": false,
+      "keyword": "cents",
+      "name": "His two cents",
+      "description": "The money I spent writing nonsense.",
+      "presence": "Earn a living.",
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "Every inch you walk costs ten miles."
+        },
+        {
+          "topic": "pay",
+          "text": "My energy reserve tapped. I'm out. Bankrupt."
+        }
+      ]
+    },
+    {
+      "room": 14,
+      "carried": false,
+      "keyword": "screw",
+      "name": "A screw",
+      "description": "Missing a screw or three. Dig it out, make it work.",
+      "presence": "There's something wrong, something don't belong.",
+      "knowledge": [
+        {
+          "topic": "work",
+          "text": "Give me something to work with."
+        },
+        {
+          "topic": "turn",
+          "text": "I'm stuck in place, spinning my wheels."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "turn",
+          "reply": "turn"
+        }
+      ]
+    },
+    {
+      "room": 15,
+      "carried": false,
+      "keyword": "portrait",
+      "name": "A red portrait",
+      "description": "I see a red portrait of dread. Projected image shows the reflection clear.",
+      "presence": "Can you see? Can your eyes see?",
+      "knowledge": [
+        {
+          "topic": "face",
+          "text": "I forget the shape of my face."
+        },
+        {
+          "topic": "back",
+          "text": "I'd go round and round in circles."
+        }
+      ]
+    },
+    {
+      "room": 16,
+      "carried": false,
+      "keyword": "heart",
+      "name": "Heart of Coal",
+      "description": "It's buried so far down. Hard to hold, my heart's so cold.",
+      "presence": "Take it from my hands.",
+      "knowledge": [
+        {
+          "topic": "music",
+          "text": "Every hit from her heart sets a new bar in motion."
+        },
+        {
+          "topic": "hands",
+          "text": "For all I have, it's yours."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "listen",
+          "reply": "music"
+        }
+      ]
+    },
+    {
+      "room": 17,
+      "carried": false,
+      "keyword": "balloon",
+      "name": "The balloon on the string",
+      "description": "Tie it to your wrist and keep it there. Watch it closely, it tends to come undone all by itself.",
+      "presence": "Defy gravity.",
+      "knowledge": [
+        {
+          "topic": "inside",
+          "text": "Hide me in the balloon on the string."
+        },
+        {
+          "topic": "pull",
+          "text": "You'll never hold me down."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "pull",
+          "reply": "pull"
+        }
+      ]
+    },
+    {
+      "room": 18,
+      "carried": false,
+      "keyword": "angels",
+      "name": "So many angels",
+      "description": "We dance and sway, we spin in place. All the while our feet stay locked in space.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "number",
+          "text": "How many angels can we wrangle in?"
+        },
+        {
+          "topic": "music",
+          "text": "Doot-doo-doo-dooo."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "count",
+          "reply": "number"
+        },
+        {
+          "name": "listen",
+          "reply": "music"
+        }
+      ]
+    },
+    {
+      "room": 18,
+      "carried": false,
+      "keyword": "crawler",
+      "name": "A hardcore dungeon crawler",
+      "description": "I'm fighting bosses and collecting loot to sell later at the town square.",
+      "presence": "Step right up.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "race",
+          "text": "Betcha if you race me to the top we'll both end up down below."
+        },
+        {
+          "topic": "home",
+          "text": "Welcome to where I call home. Welcome to overload. Welcome deep down below."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "race",
+          "reply": "race"
+        }
+      ]
+    },
+    {
+      "room": 19,
+      "carried": false,
+      "keyword": "bed",
+      "name": "My bed",
+      "description": "I'm sittin' in my bed. What time is it? Endless nights that I forget.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "time",
+          "text": "Welcome to every day."
+        },
+        {
+          "topic": "sleep",
+          "text": "You'll go far far deep into dreams, but you'll be safe."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "sit",
+          "reply": "time"
+        },
+        {
+          "name": "sleep",
+          "reply": "sleep"
+        }
+      ]
+    },
+    {
+      "room": 19,
+      "carried": false,
+      "keyword": "button",
+      "name": "A button",
+      "description": "By clicking a button and waiting thirty days. Straight back to blank factory state.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "answer",
+          "text": "Hello, tell me what's inside you."
+        },
+        {
+          "topic": "home",
+          "text": "I have found another way down."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "push",
+          "reply": "answer"
+        }
+      ]
+    },
+    {
+      "room": 18,
+      "carried": false,
+      "keyword": "operator",
+      "name": "Internal correspondence",
+      "description": "Product Development / Recreational Systems. Operator behaviour on the second experimental instrument.",
+      "knowledge": [
+        {
+          "topic": "drawing",
+          "text": "Please retain the small drawing exercise in the preliminary software collection. It has no obvious commercial application. This is precisely why we wish to observe it."
+        },
+        {
+          "topic": "errors",
+          "text": "Errors should be presented as information about the proposed instruction, rather than as an indictment of the operator."
+        },
+        {
+          "topic": "time",
+          "text": "We suggest that the time involved is in certain circumstances the result being sought."
+        }
+      ]
+    },
+    {
+      "room": 20,
+      "carried": false,
+      "keyword": "preview",
+      "name": "LA-1057-E",
+      "description": "Preliminary LA-1057-E enclosure concept. And it looks like whoever wrote it was two.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "price",
+          "text": "No retail release date or price is announced. And it costs as much as two pairs of shoes."
+        },
+        {
+          "topic": "idea",
+          "text": "Make an alphabet march across the screen."
+        }
+      ]
+    },
+    {
+      "room": 20,
+      "carried": false,
+      "keyword": "drawing",
+      "name": "The small drawing exercise",
+      "description": "A letter A near the centre of the screen. Each move leaves another letter behind.",
+      "knowledge": [
+        {
+          "topic": "loop",
+          "text": "6, 6, 2, 2, 4, 4, 8, 8. You should draw a small square outline."
+        },
+        {
+          "topic": "key",
+          "text": "8 UP, 4 LEFT, 6 RIGHT, 2 DOWN, 0 FINISH."
+        },
+        {
+          "topic": "picture",
+          "text": "I could see myself drawing lines. Drawing lines every day."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "draw",
+          "reply": "picture"
+        }
+      ]
+    },
+    {
+      "room": 21,
+      "carried": false,
+      "keyword": "desk",
+      "name": "Their desk",
+      "description": "The kid fidgeting at their desk with their shoes untied and their hair a mess.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "letter",
+          "text": "Make a letter appear. Then make a different one."
+        },
+        {
+          "topic": "loop",
+          "text": "Each trip around the loop moves both forward by one."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "sit",
+          "reply": "letter"
+        }
+      ]
+    },
+    {
+      "room": 22,
+      "carried": false,
+      "keyword": "bell",
+      "name": "M. Bell",
+      "description": "The Man Who Smells Plot.",
+      "presence": "What sort of story am I in, and am I going to survive it?",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "version",
+          "text": "Which version am I supposed to keep?"
+        },
+        {
+          "topic": "book",
+          "text": "Have none of you people ever read a fucking book?"
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "version"
+        }
+      ]
+    },
+    {
+      "room": 23,
+      "carried": false,
+      "keyword": "typewriter",
+      "name": "A five-digit input instrument",
+      "description": "The display is divided into 32 columns and 12 rows.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "letter",
+          "text": "Try a letter: it should not be drawn."
+        },
+        {
+          "topic": "numbers",
+          "text": "The digits appear in a row."
+        },
+        {
+          "topic": "name",
+          "text": "Were you thinking of somebody else when ya put your name on me?"
+        }
+      ],
+      "verbs": [
+        {
+          "name": "type",
+          "reply": "letter"
+        }
+      ]
+    },
+    {
+      "room": 24,
+      "carried": false,
+      "keyword": "mercer",
+      "name": "S. Mercer",
+      "description": "The Cat. He likes numbers, games and strange systems.",
+      "components": {
+        "actor": true
+      },
+      "knowledge": [
+        {
+          "topic": "cat",
+          "text": "The Cat went looking for something in pi."
+        },
+        {
+          "topic": "change",
+          "text": "Can you predict what the computer will do? Can you make it surprise you?"
+        },
+        {
+          "topic": "name",
+          "text": "Change line 50 to 50 IF A < 4 GOTO 20 and type four uppercase letters. Try REVY."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "change"
+        }
+      ]
+    },
+    {
+      "room": 25,
+      "carried": false,
+      "keyword": "revy",
+      "name": "Revy",
+      "description": "A Computer Full of Worlds. Meet ATLAS.",
+      "presence": "But where does my world go when I'm not playing?",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "castle",
+          "text": "So I don't have to make my whole castle again just to look at it differently?"
+        },
+        {
+          "topic": "tomorrow",
+          "text": "See you tomorrow, castle!"
+        }
+      ],
+      "verbs": [
+        {
+          "name": "talk",
+          "reply": "castle"
+        }
+      ]
+    },
+    {
+      "room": 25,
+      "carried": false,
+      "keyword": "disk",
+      "name": "Your disk",
+      "description": "It remembers the places, the things and the connections you've saved.",
+      "knowledge": [
+        {
+          "topic": "world",
+          "text": "Somewhere to be. Something to discover. Somewhere else to go."
+        },
+        {
+          "topic": "keep",
+          "text": "Leaving, saving and closing are three different things!"
+        }
+      ]
+    },
+    {
+      "room": 26,
+      "carried": false,
+      "keyword": "display",
+      "name": "A programmable character display",
+      "description": "The display retains the result. Look at me, a card, a tragedy.",
+      "components": {
+        "fixed": true
+      },
+      "knowledge": [
+        {
+          "topic": "reset",
+          "text": "Reset erases your previous program."
+        },
+        {
+          "topic": "keep",
+          "text": "We cannot advertise a computer that remembers when it does not yet do so."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "reset",
+          "reply": "reset"
+        }
+      ]
+    },
+    {
+      "room": 27,
+      "carried": false,
+      "keyword": "letter",
+      "name": "An A",
+      "description": "The value describes the letter. The coordinates describe its location.",
+      "knowledge": [
+        {
+          "topic": "change",
+          "text": "Now try 82 to make an R."
+        },
+        {
+          "topic": "keep",
+          "text": "If only the major scale was just fucking up, I'd write the most elegant solos you could."
+        },
+        {
+          "topic": "home",
+          "text": "Keep the description. You may want to visit that possibility again."
+        }
+      ],
+      "verbs": [
+        {
+          "name": "change",
+          "reply": "change"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,1 @@
-{
-  "format": "yggdrasil.bundle.lab",
-  "roots": [
-    {
-      "package": "pasdu.computer",
-      "revision": 1,
-      "sha256": "7af0dce7ba560a1a1f25eaa15c91b3ae75ac95dc403be0d99ea8069831817695"
-    }
-  ],
-  "version": 1
-}
+{"format":"yggdrasil.bundle.lab","version":1,"roots":[{"package":"pasdu.computer","revision":2,"sha256":"7e36098167b3d6b96a24d2604dafc5ed22b8c471c867398029d3ab237d4616c5"}]}
