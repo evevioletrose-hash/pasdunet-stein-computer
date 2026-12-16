@@ -1,0 +1,46 @@
+{
+  "format": "stein.package-draft",
+  "version": 1,
+  "id": "pasdu.computer",
+  "revision": 2,
+  "assets": [
+    {
+      "type": "stein.computer",
+      "id": "computer",
+      "schema": "stein.computer/1",
+      "members": {
+        "document": "computer.json"
+      }
+    },
+    {
+      "type": "stein.atlas.world",
+      "id": "home",
+      "schema": "stein.atlas.world/1",
+      "members": {
+        "document": "world.json"
+      }
+    },
+    {
+      "type": "art.palette",
+      "id": "theme",
+      "schema": "art.palette/1",
+      "members": {
+        "body": "web/palettes/pasdu.json"
+      }
+    }
+  ],
+  "members": [
+    {
+      "path": "computer.json",
+      "class": "document"
+    },
+    {
+      "path": "world.json",
+      "class": "document"
+    },
+    {
+      "path": "web/palettes/pasdu.json",
+      "class": "document"
+    }
+  ]
+}
